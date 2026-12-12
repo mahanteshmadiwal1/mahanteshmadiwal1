@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍🎓I’m currently doing MCA 1st year<br>💻I’m currently learning DSA using python<br>🧑‍💻i’m currently working on my Own Website<br>🧑‍🎓I have completed BCA
+👨‍🎓I’m currently pursuing MCA 1st year<br>💻I’m currently learning DSA using python<br>🧑‍💻i’m currently working on my Own Website<br>🧑‍🎓I have completed BCA
 
 
 ## 🌐 Socials:
